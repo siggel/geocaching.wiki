@@ -4,7 +4,7 @@
 
 ![Banner](https://raw.githubusercontent.com/siggel/coordinatejoker/master/images/playstore/banner.png)
 
-Die Quellen meiner Android App findet ihr [hier](https://github.com/siggel/coordinatejoker). Die Beschreibung liegt aktuell [hier](https://sites.google.com/site/coordinatejoker/about).
+Die Quellen meiner Android App findet ihr [hier](https://github.com/siggel/coordinatejoker) auf GitHub. Die Beschreibung liegt aktuell [hier](https://sites.google.com/site/coordinatejoker/about).
 
 ## Banner 
 
