@@ -10,5 +10,6 @@ Die Quellen meiner Android App findet ihr [hier](https://github.com/siggel/coord
 
 Banner lassen sich mittels weniger html-Zeilen ins Profil einbinden, Beispiele siehe
 
+* [GC4CET2](https://github.com/siggel/geocaching/wiki/Banner-f%C3%BCr-GC4CET2)
 * [GC5CPV2](https://github.com/siggel/geocaching/wiki/Banner-f%C3%BCr-GC5CPV2)
 
